@@ -9,4 +9,10 @@ ORDER BY name;'
 
 <img width="1030" height="360" alt="image" src="https://github.com/user-attachments/assets/784469ca-4007-4c5c-a969-a2c09705b0d2" />
 
+# add extra 10 gb in vm
+then command 'fdisk /dev/sdc'
+
+<img width="1021" height="370" alt="image" src="https://github.com/user-attachments/assets/d63e09d7-b5c2-42c5-8966-2f70a56e9c67" />
+
+' oracleasm createdisk DATA2 /dev/sdc1'
 
