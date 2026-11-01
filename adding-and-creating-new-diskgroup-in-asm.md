@@ -16,3 +16,12 @@ then command 'fdisk /dev/sdc'
 
 ' oracleasm createdisk DATA2 /dev/sdc1'
 
+from grid user
+
+'alter diskgroup DATA add disk '/dev/oracleasm/disks/DATA2';'
+
+
+<img width="891" height="163" alt="image" src="https://github.com/user-attachments/assets/ea04a787-4914-4b05-b439-4f59b6a09872" />
+
+
+
