@@ -1,3 +1,5 @@
+## adding extra 10 gb in existing diskgroup
+
 'SELECT 
     name,
     state,
