@@ -28,6 +28,9 @@ from grid user
 
 <img width="1335" height="198" alt="image" src="https://github.com/user-attachments/assets/2586fbdb-2b7a-4587-8880-a275e0db5858" />
 
+## adding a new diskgroup
+
+
 
 
 
