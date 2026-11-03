@@ -37,6 +37,10 @@ from grid user
 
 <img width="579" height="102" alt="image" src="https://github.com/user-attachments/assets/093ef842-c3f2-4419-97ed-a77c903c5f05" />
 
+'oracleasm createdisk DATA1 /dev/sdd1'
+
+<img width="737" height="76" alt="image" src="https://github.com/user-attachments/assets/11d56b11-7dce-45d6-b149-a9125291a044" />
+
 
 
 
