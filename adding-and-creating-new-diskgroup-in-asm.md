@@ -30,6 +30,12 @@ from grid user
 
 ## adding a new diskgroup
 
+'fdisk -l |grep /dev/sd |sort'
+
+<img width="864" height="255" alt="image" src="https://github.com/user-attachments/assets/54c6b3c5-2799-413d-82d2-ea35ebe0a54f" />
+
+
+<img width="579" height="102" alt="image" src="https://github.com/user-attachments/assets/093ef842-c3f2-4419-97ed-a77c903c5f05" />
 
 
 
