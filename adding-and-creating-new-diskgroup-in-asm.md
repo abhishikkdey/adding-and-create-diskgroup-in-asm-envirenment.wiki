@@ -41,6 +41,15 @@ from grid user
 
 <img width="737" height="76" alt="image" src="https://github.com/user-attachments/assets/11d56b11-7dce-45d6-b149-a9125291a044" />
 
+'oracleasm listdisks;'
+
+<img width="541" height="123" alt="image" src="https://github.com/user-attachments/assets/2632811d-9d35-4763-b2de-cb67e5748862" />
+
+# command to create new diskgroup in oracle
+
+'create diskgroup DATA1 external redundancy disk '/dev/oracleasm/disks/DATA1';
+
+<img width="1095" height="106" alt="image" src="https://github.com/user-attachments/assets/f46817a1-4846-4475-ab1e-41b3145d2947" />
 
 
 
